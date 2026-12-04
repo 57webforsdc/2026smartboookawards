@@ -1,0 +1,6 @@
+{
+  "name":"sujeong-smartbook-2026","private":true,"type":"module",
+  "engines":{"node":"24.x"},
+  "scripts":{"build":"node setup.mjs"},
+  "dependencies":{"@neondatabase/serverless":"1.2.2"}
+}
